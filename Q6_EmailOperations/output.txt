@@ -1,0 +1,11 @@
+Enter email address: Length: 22
+Username: 1BM25CS001
+Domain: bmsce.ac.in
+Institution check: Valid BMSCE domain
+Lowercase email: 1bm25cs001@bmsce.ac.in
+Enter prefix to check: Starts with prefix: true
+Ends with bmsce.ac.in: true
+Updated email: 1bm25cs001@cse.bmsce.ac.in
+Enter sequence to search: Contains sequence: false
+Trimmed email: 1BM25CS001@bmsce.ac.in
+Enter another email to compare: Emails identical (ignoring case): true

@@ -1,0 +1,13 @@
+RAILWAY RESERVATION SYSTEM (Seats 1-10)
+How many booking attempts? 
+Enter seat number for attempt 1: Seat 3 booked successfully.
+Transaction attempt completed.
+
+Enter seat number for attempt 2: Seat 3 is already booked.
+Transaction attempt completed.
+
+Enter seat number for attempt 3: Invalid seat number. Choose 1 to 10.
+Transaction attempt completed.
+
+Enter seat number for attempt 4: Incorrect user input. Please enter a number.
+Transaction attempt completed.

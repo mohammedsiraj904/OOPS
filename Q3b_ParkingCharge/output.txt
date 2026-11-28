@@ -1,0 +1,11 @@
+TWO WHEELER PARKING DETAILS
+Vehicle Number: KA01AB1234
+Vehicle Type: Two Wheeler
+Parking Hours: 4
+Total Parking Charge: Rs. 60
+
+FOUR WHEELER PARKING DETAILS
+Vehicle Number: KA02CD5678
+Vehicle Type: Four Wheeler
+Parking Hours: 5
+Total Parking Charge: Rs. 190

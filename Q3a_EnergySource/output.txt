@@ -1,0 +1,11 @@
+SOLAR ENERGY DETAILS
+Source ID: 101
+Source Name: Solar Energy
+Energy Generated: 4000.0 kWh
+Efficiency: 80.00%
+
+WIND ENERGY DETAILS
+Source ID: 102
+Source Name: Wind Energy
+Energy Generated: 6000.0 kWh
+Efficiency: 75.00%

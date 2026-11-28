@@ -1,0 +1,35 @@
+BOOK DETAILS
+Book ID: 101
+Title: Java
+Author: James Gosling
+Price: Rs. 500.00
+
+Book ID: 102
+Title: Python
+Author: Guido van Rossum
+Price: Rs. 700.00
+
+Book ID: 103
+Title: C Programming
+Author: Dennis Ritchie
+Price: Rs. 400.00
+
+SEARCH BY BOOK ID (102)
+Book ID: 102
+Title: Python
+Author: Guido van Rossum
+Price: Rs. 700.00
+
+SEARCH BY TITLE (Java)
+Book ID: 101
+Title: Java
+Author: James Gosling
+Price: Rs. 500.00
+
+COSTLIER BOOK BETWEEN JAVA AND PYTHON
+Book ID: 102
+Title: Python
+Author: Guido van Rossum
+Price: Rs. 700.00
+
+Total books created: 3

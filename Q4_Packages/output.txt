@@ -1,0 +1,7 @@
+Deposited: Rs. 2000.0
+Withdrawn: Rs. 1500.0
+
+----- TRANSACTION REPORT -----
+Account Number: 1001
+Current Balance: Rs. 5500.00
+------------------------------
