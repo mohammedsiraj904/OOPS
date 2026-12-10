@@ -1,0 +1,12 @@
+Enter details for Patient 1 (Alphanumeric ID)
+Patient ID: Doctor Name: 
+Enter details for Patient 2 (Numeric ID as String)
+Patient ID: Doctor Name: 
+Patient Records
+Record 1:
+Patient ID: P123A
+Doctor Assigned: Dr. Sharma
+
+Record 2:
+Patient ID: 20456
+Doctor Assigned: Dr. Khan

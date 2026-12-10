@@ -1,0 +1,6 @@
+Enter USN: Enter Name: Enter Marks (-1 for absent): 
+Student Details
+USN: 1BM23CS001
+Name: Aarav
+Marks: 85
+Result: PASS
