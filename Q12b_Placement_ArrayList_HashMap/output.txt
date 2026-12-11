@@ -1,52 +1,111 @@
+COLLEGE PLACEMENT REGISTRATION SYSTEM
+=====================================
 
-1.Register Student
-2.Search by USN
-3.Remove by USN
-4.Display All Students
-0.Exit
-Enter choice: Enter USN: Enter Name: Enter Branch: Enter CGPA: Student registered successfully.
+1. Register Student
+2. Search by USN
+3. Remove by USN
+4. Display All Students
+0. Exit
 
-1.Register Student
-2.Search by USN
-3.Remove by USN
-4.Display All Students
-0.Exit
-Enter choice: Enter USN: Enter Name: Enter Branch: Enter CGPA: Student registered successfully.
+Enter choice: 1
 
-1.Register Student
-2.Search by USN
-3.Remove by USN
-4.Display All Students
-0.Exit
-Enter choice: Enter USN to search: USN: 1BM23CS001, Name: Aarav, Branch: CSE, CGPA: 8.7
+Enter USN: 1BM23CS001
+Enter Name: Aarav
+Enter Branch: CSE
+Enter CGPA: 8.7
 
-1.Register Student
-2.Search by USN
-3.Remove by USN
-4.Display All Students
-0.Exit
-Enter choice: Registered Students:
-USN: 1BM23CS001, Name: Aarav, Branch: CSE, CGPA: 8.7
-USN: 1BM23CS002, Name: Diya, Branch: ISE, CGPA: 9.1
+Student registered successfully.
 
-1.Register Student
-2.Search by USN
-3.Remove by USN
-4.Display All Students
-0.Exit
-Enter choice: Enter USN to remove: Student removed successfully.
 
-1.Register Student
-2.Search by USN
-3.Remove by USN
-4.Display All Students
-0.Exit
-Enter choice: Registered Students:
-USN: 1BM23CS002, Name: Diya, Branch: ISE, CGPA: 9.1
+1. Register Student
+2. Search by USN
+3. Remove by USN
+4. Display All Students
+0. Exit
 
-1.Register Student
-2.Search by USN
-3.Remove by USN
-4.Display All Students
-0.Exit
-Enter choice: Exiting Placement Registration System.
+Enter choice: 1
+
+Enter USN: 1BM23CS002
+Enter Name: Diya
+Enter Branch: ISE
+Enter CGPA: 9.1
+
+Student registered successfully.
+
+
+1. Register Student
+2. Search by USN
+3. Remove by USN
+4. Display All Students
+0. Exit
+
+Enter choice: 2
+
+Enter USN to search: 1BM23CS001
+
+Student Found:
+USN: 1BM23CS001
+Name: Aarav
+Branch: CSE
+CGPA: 8.7
+
+
+1. Register Student
+2. Search by USN
+3. Remove by USN
+4. Display All Students
+0. Exit
+
+Enter choice: 4
+
+Registered Students:
+
+USN: 1BM23CS001
+Name: Aarav
+Branch: CSE
+CGPA: 8.7
+
+USN: 1BM23CS002
+Name: Diya
+Branch: ISE
+CGPA: 9.1
+
+
+1. Register Student
+2. Search by USN
+3. Remove by USN
+4. Display All Students
+0. Exit
+
+Enter choice: 3
+
+Enter USN to remove: 1BM23CS001
+
+Student removed successfully.
+
+
+1. Register Student
+2. Search by USN
+3. Remove by USN
+4. Display All Students
+0. Exit
+
+Enter choice: 4
+
+Registered Students:
+
+USN: 1BM23CS002
+Name: Diya
+Branch: ISE
+CGPA: 9.1
+
+
+1. Register Student
+2. Search by USN
+3. Remove by USN
+4. Display All Students
+0. Exit
+
+Enter choice: 0
+
+Exiting Placement Registration System.
